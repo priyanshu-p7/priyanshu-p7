@@ -207,7 +207,11 @@ Co-presented research at a national conference at **IIT Kanpur, May 2025**, expl
 <div align="center">
 
 <a href="https://leetcode.com/u/priyanshu-p7/">
-  <img width="580" src="https://leetcard.jacoblin.cool/CodeSage_7?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Statistics" />
+  <img
+    width="580"
+    src="https://leetcard.jacoblin.cool/priyanshu-p7?theme=dark&font=Fira%20Code&ext=heatmap"
+    alt="LeetCode Statistics"
+  />
 </a>
 
 <br/><br/>
@@ -229,13 +233,25 @@ Co-presented research at a national conference at **IIT Kanpur, May 2025**, expl
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=priyanshu-p7&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&icon_color=60A5FA&border_color=1E3A5F&border_radius=10" alt="GitHub Statistics" />
+<img
+  height="170"
+  src="./profile/stats.svg"
+  alt="GitHub Statistics"
+/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu-p7&layout=compact&langs_count=6&bg_color=0B1220&title_color=38BDF8&text_color=CBD5E1&border_color=1E3A5F&border_radius=10" alt="Most Used Languages" />
+<img
+  height="170"
+  src="./profile/top-langs.svg"
+  alt="Most Used Languages"
+/>
 
 <br/><br/>
 
-<img width="580" src="https://streak-stats.demolab.com?user=priyanshu-p7&background=0B1220&border=1E3A5F&stroke=1E3A5F&ring=38BDF8&fire=60A5FA&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8&border_radius=10" alt="GitHub Streak" />
+<img
+  width="580"
+  src="./profile/streak.svg"
+  alt="GitHub Streak"
+/>
 
 </div>
 
