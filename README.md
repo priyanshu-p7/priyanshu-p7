@@ -21,10 +21,10 @@
 <a href="mailto:priyanshukumar94460@gmail.com">
   <img alt="Email" src="https://img.shields.io/badge/Email-0B1526?style=for-the-badge&logo=gmail&logoColor=38BDF8" />
 </a>
-<a href="https://leetcode.com/u/CodeSage_7/">
+<a href="https://leetcode.com/u/priyanshu-p7/">
   <img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-0B1526?style=for-the-badge&logo=leetcode&logoColor=38BDF8" />
 </a>
-<a href="https://codolio.com/profile/CodeSage_7">
+<a href="https://codolio.com/profile/priyanshu-p7">
   <img alt="Codolio" src="https://img.shields.io/badge/Codolio-0B1526?style=for-the-badge" />
 </a>
 
@@ -51,7 +51,7 @@ I enjoy building full-stack applications, solving algorithmic problems, and inte
 <div align="center">
 
 <img alt="CGPA" src="https://img.shields.io/badge/CGPA-9.25%20%2F%2010-0369A1?style=for-the-badge&labelColor=0B1526" />
-<img alt="Problems solved" src="https://img.shields.io/badge/DSA-350%2B%20Problems-0369A1?style=for-the-badge&labelColor=0B1526" />
+<img alt="Problems solved" src="https://img.shields.io/badge/DSA-400%2B%20Problems-0369A1?style=for-the-badge&labelColor=0B1526" />
 <img alt="Peak rating" src="https://img.shields.io/badge/Peak%20Rating-1511-0369A1?style=for-the-badge&labelColor=0B1526" />
 <img alt="Hackathon podiums" src="https://img.shields.io/badge/Hackathons-2%20Podiums-0369A1?style=for-the-badge&labelColor=0B1526" />
 
