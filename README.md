@@ -1,192 +1,218 @@
+<!--
+  Priyanshu Kumar Prasad | Cyber Blue
+  Profile repository: priyanshu-p7/priyanshu-p7
+-->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&text=PRIYANSHU%20KUMAR%20PRASAD&fontSize=38&fontColor=E5E7EB&fontAlignY=38&animation=fadeIn&color=0:05070B,45:111827,100:172554&descSize=16&descAlignY=60&descColor=67E8F9" alt="Dark wave banner with Priyanshu Kumar Prasad's name" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=240&amp;color=0:060B16,50:0D2242,100:164E83&amp;text=Priyanshu%20Kumar%20Prasad&amp;fontSize=48&amp;fontColor=E2E8F0&amp;fontAlignY=39&amp;animation=fadeIn&amp;desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer&amp;descSize=19&amp;descAlignY=59&amp;descColor=7DD3FC" alt="Priyanshu Kumar Prasad — Software Engineer | Full Stack Developer" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=FF0033&background=00000000&center=true&vCenter=true&width=760&height=45&lines=%3E+initializing+void.exe+...;%3E+full+stack+developer+%E2%80%A2+ai+builder;%3E+building+AI-driven+education+platforms;%3E+4+hackathon+finishes+%E2%80%A2+2+podiums;%3E+status%3A+awake.+shipping.+always." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=3000&amp;pause=1100&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Building+software+that+solves+real+problems;Full+Stack+Development+%7C+AI+Integration;Learning.+Building.+Improving." alt="Building software that solves real problems" />
+
+<br/>
+
+<a href="https://priyanshuz.in/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0B1526?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=38BDF8" /></a>
+<a href="https://www.linkedin.com/in/priyanshu-p7/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B1526?style=for-the-badge&amp;logo=linkedin&amp;logoColor=38BDF8" /></a>
+<a href="mailto:priyanshukumar94460@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0B1526?style=for-the-badge&amp;logo=gmail&amp;logoColor=38BDF8" /></a>
+<a href="https://leetcode.com/u/CodeSage_7/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-0B1526?style=for-the-badge&amp;logo=leetcode&amp;logoColor=38BDF8" /></a>
+<a href="https://codolio.com/profile/CodeSage_7"><img alt="Codolio" src="https://img.shields.io/badge/Codolio-0B1526?style=for-the-badge&amp;logo=codeforces&amp;logoColor=38BDF8" /></a>
+
+<br/>
+
+<img alt="Open to work" src="https://img.shields.io/badge/OPEN%20TO-Software%20Engineering%20Roles-0284C7?style=flat-square&amp;labelColor=0B1526" />
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=priyanshu-p7&amp;label=PROFILE%20VIEWS&amp;color=0369A1&amp;style=flat-square" />
+
+</div>
+
+## About me
+
+I'm a final-year **Computer Science and Engineering** undergraduate at Babu Banarasi Das University, Lucknow (Class of 2027).
+
+I enjoy building full-stack applications, solving algorithmic problems and integrating AI into practical software. My projects span student-focused platforms, event ticketing and AI-powered career tools. I'm currently strengthening my software engineering fundamentals, backend development and problem-solving skills.
+
+- **Current focus:** Advanced C++, Data Structures & Algorithms, Backend Development and AI Integration.
+- **Interested in:** Software engineering, full-stack development and technology that solves meaningful problems.
+- **Open to:** Entry-level software engineering roles, internships and open-source collaboration.
+
+<div align="center">
+
+<img alt="CGPA 9.25" src="https://img.shields.io/badge/CGPA-9.25%20%2F%2010-0369A1?style=for-the-badge&amp;labelColor=0B1526" />
+<img alt="350+ problems solved" src="https://img.shields.io/badge/DSA-350%2B%20Problems-0369A1?style=for-the-badge&amp;labelColor=0B1526" />
+<img alt="LeetCode peak rating 1511" src="https://img.shields.io/badge/Peak%20Rating-1511-0369A1?style=for-the-badge&amp;labelColor=0B1526" />
+<img alt="Two hackathon podiums" src="https://img.shields.io/badge/Hackathons-2%20Podiums-0369A1?style=for-the-badge&amp;labelColor=0B1526" />
+
+</div>
+
+---
+
+## Featured projects
+
+### [BBD College Papers](https://github.com/Tanay2920003/BBD-COLLEGEPAPERS-STUDIO) · Student resource platform
+
+A centralized academic platform designed to make university resources easier to discover and access.
+
+- Organizes **1,200+ previous-year question papers across 18+ branches**.
+- Integrates notes, roadmaps, blogs, official university resources and student utilities.
+- Provides structured navigation and an accessible, student-focused interface.
+
+`React` · `Tailwind CSS` · `JavaScript` · `Supabase`
+
+[![Repository](https://img.shields.io/badge/Repository-0B1526?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/Tanay2920003/BBD-COLLEGEPAPERS-STUDIO)
+[![Live website](https://img.shields.io/badge/Live%20Website-0369A1?style=flat-square&logo=googlechrome&logoColor=white)](https://bbdcollegepapers.in/)
+
+### [Eventify](https://github.com/priyanshu-p7/Eventify) · Event discovery & ticketing
+
+A full-stack application for discovering events, booking tickets and managing event operations.
+
+- Implements secure JWT authentication, role-based access control and QR ticket verification.
+- Provides an organizer dashboard with analytics, attendee tracking and seat management.
+- Uses atomic booking logic to prevent seat overselling, plus image hosting and email notifications.
+
+`React` · `Node.js` · `Express.js` · `MongoDB` · `Tailwind CSS` · `JWT` · `ImageKit`
+
+[![Repository](https://img.shields.io/badge/Repository-0B1526?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/priyanshu-p7/Eventify)
+[![Live demo](https://img.shields.io/badge/Live%20Demo-0369A1?style=flat-square&logo=vercel&logoColor=white)](https://kalpathon-eventify.vercel.app/)
+
+### [AI-Powered Resume Analyzer](https://github.com/priyanshu-p7/AI-Powered-Resume-Analyzer) · Career technology
+
+A serverless AI application that evaluates resumes and provides actionable improvement suggestions.
+
+- Supports drag-and-drop resume uploads and AI-assisted ATS compatibility analysis.
+- Evaluates content, writing tone, skill relevance and missing sections.
+- Uses Puter.js for authentication, cloud storage and AI orchestration without a dedicated backend.
+
+`React` · `TypeScript` · `React Router` · `Tailwind CSS` · `Zustand` · `Puter.js`
+
+[![Repository](https://img.shields.io/badge/Repository-0B1526?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/priyanshu-p7/AI-Powered-Resume-Analyzer)
+
+<div align="right">
+
+[Explore all repositories →](https://github.com/priyanshu-p7?tab=repositories)
+
+</div>
+
+---
+
+## Technical skills
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=cpp,java,py,js,ts&amp;theme=dark" alt="C++, Java, Python, JavaScript, TypeScript" />
+<br/>
+<img src="https://img.shields.io/badge/SQL-0B1526?style=flat-square&amp;logo=postgresql&amp;logoColor=38BDF8" alt="SQL" />
+
+<br/>
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&amp;theme=dark" alt="HTML, CSS, React, Tailwind CSS, Vite" />
+
+<br/>
+
+**Backend & databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,supabase&amp;theme=dark" alt="Node.js, Express, MongoDB, PostgreSQL, MySQL, Supabase" />
+
+<br/>
+
+**Developer tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&amp;theme=dark" alt="Git, GitHub, Postman, VS Code, Vercel" />
+
+<br/>
+
+**Core computer science**
+
+<img alt="Data Structures & Algorithms" src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0B1526?style=flat-square" />
+<img alt="Object-Oriented Programming" src="https://img.shields.io/badge/OOP-0B1526?style=flat-square" />
+<img alt="Database Management Systems" src="https://img.shields.io/badge/DBMS-0B1526?style=flat-square" />
+<img alt="Operating Systems" src="https://img.shields.io/badge/Operating%20Systems-0B1526?style=flat-square" />
+<img alt="Computer Networks" src="https://img.shields.io/badge/Computer%20Networks-0B1526?style=flat-square" />
+
+</div>
+
+---
+
+## Achievements & recognition
+
+| Achievement | Recognition |
+| :--- | :--- |
+| Kalpathon Hackathon — Akhil Jyot '25, BBDU | **3rd place** |
+| LetsUpgrade Frontend Hackathon | **3rd place** |
+| InnVedX Hackathon — Utkarsh, BBDU | **Top 5** |
+| Hack-a-Skill × Celesta '25, IIT Patna | **Qualified for Lucknow multicity round** |
+| CSE academic ranking, BBD University | **Rank 2** in Year 1 · **Rank 1** in Year 2 |
+| Academic merit scholarships | **₹44,000 in each of the first two years** |
+| Competitive programming | **350+ problems solved** across LeetCode, Codeforces and GFG |
+
+### Research experience
+
+- **AI Integration in Virtual Labs** — co-presented research at a national conference at IIT Kanpur in May 2025, exploring the role of artificial intelligence in improving virtual learning environments.
+
+---
+
+## Problem solving
+
+<div align="center">
+
+<a href="https://leetcode.com/u/CodeSage_7/">
+  <img width="580" src="https://leetcard.jacoblin.cool/CodeSage_7?theme=dark&amp;font=Fira%20Code&amp;ext=heatmap" alt="LeetCode statistics for CodeSage_7" />
 </a>
 
-<br/><br/>
+<br/>
 
-<a href="https://linkedin.com/in/priyanshu-p7"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FF0033&labelColor=000000&color=111111"/></a>
-<a href="mailto:priyanshukumar94460@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=FF0033&labelColor=000000&color=111111"/></a>
-<a href="https://x.com/priyans02757071"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=FF0033&labelColor=000000&color=111111"/></a>
-<a href="https://instagram.com/priyanshu_kumar._008"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=FF0033&labelColor=000000&color=111111"/></a>
-<a href="https://leetcode.com/priyanshu-p7"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FF0033&labelColor=000000&color=111111"/></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=priyanshu-p7&label=SOULS%20VISITED&color=000000&labelColor=0a0a0a&style=flat-square"/>
-<img src="https://img.shields.io/github/followers/priyanshu-p7?label=FOLLOWERS&style=flat-square&color=000000&labelColor=0a0a0a&logo=github&logoColor=FF0033"/>
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-FF0033?style=flat-square&labelColor=0a0a0a"/>
+<a href="https://codolio.com/profile/CodeSage_7"><img src="https://img.shields.io/badge/View%20Coding%20Profile-0369A1?style=for-the-badge&amp;logo=codeforces&amp;logoColor=white" alt="View coding profile on Codolio" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FF0033,100:000000&height=2&section=header" width="100%"/>
+---
 
-<!-- ══════════════════════════ 00 · BOOT ══════════════════════════ -->
-
-<h3 align="center">▓▒░ 00 · BOOT SEQUENCE ░▒▓</h3>
-
-```bash
-[  OK  ] Loading kernel ............ B.Tech CSE @ BBD University
-[  OK  ] Mounting languages ........ C++ · Java · Python · JavaScript · SQL
-[  OK  ] Starting services ......... React · Node · Express · MongoDB
-[  OK  ] Syncing trophies .......... 4 hackathon finishes · 2 podiums
-[  OK  ] Compiling ambition ........ AI-driven education platforms
-[  ..  ] Learning .................. Advanced C++ · DSA · Prompt Engineering
-[  >>  ] System ready. Awaiting your command_
-```
+## GitHub activity
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/CGPA-9.25-FF0033?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/PROBLEMS%20SOLVED-350+-FF0033?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/PEAK%20RATING-1511-FF0033?style=for-the-badge&labelColor=0a0a0a"/>
-<img src="https://img.shields.io/badge/PAPERS%20SERVED-1200+-FF0033?style=for-the-badge&labelColor=0a0a0a"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=priyanshu-p7&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=github&amp;bg_color=0B1220&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;icon_color=60A5FA&amp;border_color=1E3A5F&amp;border_radius=10" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu-p7&amp;layout=compact&amp;langs_count=6&amp;bg_color=0B1220&amp;title_color=38BDF8&amp;text_color=CBD5E1&amp;border_color=1E3A5F&amp;border_radius=10" alt="Most-used repository languages" />
 
-</div>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FF0033,100:000000&height=2&section=header" width="100%"/>
+<img width="580" src="https://streak-stats.demolab.com?user=priyanshu-p7&amp;background=0B1220&amp;border=1E3A5F&amp;stroke=1E3A5F&amp;ring=38BDF8&amp;fire=60A5FA&amp;currStreakNum=E2E8F0&amp;sideNums=E2E8F0&amp;currStreakLabel=38BDF8&amp;sideLabels=94A3B8&amp;dates=94A3B8&amp;border_radius=10" alt="GitHub contribution streak" />
 
-<!-- ══════════════════════════ 01 · DOSSIER ══════════════════════════ -->
+<br/><br/>
 
-<h3 align="center">▓▒░ 01 · CLASSIFIED DOSSIER ░▒▓</h3>
-
-```
-╔═[ SUBJECT FILE · ACCESS GRANTED ]══════════════════════════
-║
-║  NAME         :  Priyanshu Kumar Prasad
-║  CLASS        :  Full Stack Developer
-║  BASE         :  BBD University, Lucknow, India
-║  ACADEMICS    :  CGPA 9.25 · Rank 2 (Year 1) · Rank 1 (Year 2)
-║  MISSION      :  AI-driven education platforms
-║  INTERESTS    :  Student productivity tech · Impactful projects
-║  TRAINING     :  Advanced C++ · DSA · Prompt Engineering · Backend
-║  SUPERPOWER   :  I build consistently.
-║  ASK ME ABOUT :  React · MERN · ATS tooling · Hackathon strategy
-║
-╚════════════════════════════════════════════════════════════
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FF0033,100:000000&height=2&section=header" width="100%"/>
-
-<!-- ══════════════════════════ 02 · ARSENAL ══════════════════════════ -->
-
-<h3 align="center">▓▒░ 02 · ARSENAL ░▒▓</h3>
-
-<div align="center">
-
-<sub><code>// LANGUAGES</code></sub><br/>
-<img src="https://skillicons.dev/icons?i=cpp,c,java,py,js,ts,html,css&theme=dark&perline=8" /><br/><br/>
-
-<sub><code>// FRAMEWORKS</code></sub><br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,vite&theme=dark&perline=8" /><br/><br/>
-
-<sub><code>// DATABASES</code></sub><br/>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark&perline=8" /><br/><br/>
-
-<sub><code>// TOOLS</code></sub><br/>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel,arduino&theme=dark&perline=8" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshu-p7&amp;bg_color=0B1220&amp;color=94A3B8&amp;line=38BDF8&amp;point=BAE6FD&amp;area=true&amp;area_color=164E83&amp;hide_border=true&amp;title_color=38BDF8&amp;custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
 
 </div>
 
 <details>
-<summary><b>🔒 &nbsp;Open classified files: Core CS</b></summary>
+<summary><b>Watch my contribution snake</b></summary>
 <br/>
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-000000?style=flat-square&labelColor=0a0a0a&color=FF0033"/>
-<img src="https://img.shields.io/badge/OOP-000000?style=flat-square&labelColor=0a0a0a&color=FF0033"/>
-<img src="https://img.shields.io/badge/DBMS-000000?style=flat-square&labelColor=0a0a0a&color=FF0033"/>
-<img src="https://img.shields.io/badge/Computer%20Networks-000000?style=flat-square&labelColor=0a0a0a&color=FF0033"/>
-<img src="https://img.shields.io/badge/Operating%20Systems-000000?style=flat-square&labelColor=0a0a0a&color=FF0033"/>
-
-</div>
+<!-- Generated by .github/workflows/snake.yml. Run it once before opening this section. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshu-p7/priyanshu-p7/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshu-p7/priyanshu-p7/output/github-snake.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/priyanshu-p7/priyanshu-p7/output/github-snake-dark.svg" alt="Animated GitHub contribution snake" />
+  </picture>
+</p>
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FF0033,100:000000&height=2&section=header" width="100%"/>
-
-
-<!-- ══════════════════════════ 04 · BOSS FIGHTS ══════════════════════════ -->
-
-<h3 align="center">▓▒░ 03 · BOSS FIGHTS CLEARED ░▒▓</h3>
+---
 
 <div align="center">
 
-```diff
-+ [ RANK 3 ]  Kalpathon Hackathon .............. Akhil Jyot '25, BBDU Lucknow
-+ [ RANK 3 ]  Frontend Hackathon ............... LetsUpgrade
-+ [ TOP 5  ]  InnVedX Hackathon ................ Utkarsh, BBD University
-+ [ FINALS ]  Lucknow MULTICITY (qualified) .... Hack-a-Skill x Celesta '25, IIT Patna
-+ [ RANK 2 ]  CSE Department, Year 1
-+ [ RANK 1 ]  CSE Department, Year 2
-```
+### Let's connect
 
-<img src="https://github-profile-trophy.vercel.app/?username=priyanshu-p7&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" />
+I'm interested in meaningful software projects, engineering opportunities and collaboration.
 
-</div>
+**[Portfolio](https://priyanshuz.in/)** · **[LinkedIn](https://www.linkedin.com/in/priyanshu-p7/)** · **[Email](mailto:priyanshukumar94460@gmail.com)**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FF0033,100:000000&height=2&section=header" width="100%"/>
+<sub>Keep learning. Keep building. Keep improving.</sub>
 
-<!-- ══════════════════════════ 05 · TELEMETRY ══════════════════════════ -->
-
-<h3 align="center">▓▒░ 04 · TELEMETRY ░▒▓</h3>
-
-<div align="center">
-  <img height="185" src="https://github-readme-stats.vercel.app/api?username=priyanshu-p7&show_icons=true&hide_border=false&border_color=111111&bg_color=000000&title_color=FF0033&icon_color=FF0033&text_color=9a9a9a&count_private=true&rank_icon=github" />
-  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu-p7&layout=compact&langs_count=8&hide_border=false&border_color=111111&bg_color=000000&title_color=FF0033&text_color=9a9a9a" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=priyanshu-p7&hide_border=false&background=000000&border=111111&stroke=111111&ring=FF0033&fire=FF0033&currStreakLabel=FF0033&currStreakNum=ffffff&sideNums=ffffff&sideLabels=6b6b6b&dates=6b6b6b" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshu-p7&bg_color=000000&color=FF0033&line=FF0033&point=ffffff&area=true&area_color=FF0033&hide_border=true&title_color=FF0033" width="100%"/>
-</div>
-
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/codesage_7?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FF0033,100:000000&height=2&section=header" width="100%"/>
-
-<!-- ══════════════════════════ 05 · LONG GAME ══════════════════════════ -->
-
-<h3 align="center">▓▒░ 06 · THE LONG GAME ░▒▓</h3>
-
-```diff
-+ Building AI-driven education platforms that make student life easier
-+ Going deep on advanced C++ and DSA
-+ Sharpening prompt engineering and backend logic
-+ Shipping consistently. Contributing to open source.
-- Excuses.exe has been terminated
-- Tutorial hell: process killed
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:FF0033,100:000000&height=2&section=header" width="100%"/>
-
-<!-- ══════════════════════════ 06 · TRANSMISSION ══════════════════════════ -->
-
-<h3 align="center">▓▒░ 07 · OPEN A CHANNEL ░▒▓</h3>
-
-<div align="center">
-
-```bash
-$ ./connect.sh --idea --internship --hackathon-team
-> Signal detected. Channel open. Transmit when ready_
-```
-
-<a href="mailto:priyanshukumar94460@gmail.com"><img src="https://img.shields.io/badge/TRANSMIT-000000?style=for-the-badge&logo=gmail&logoColor=FF0033&labelColor=000000&color=111111"/></a>
-<a href="https://linkedin.com/in/priyanshu-p7"><img src="https://img.shields.io/badge/CONNECT-000000?style=for-the-badge&logo=linkedin&logoColor=FF0033&labelColor=000000&color=111111"/></a>
-
-<br/><br/>
-
-<sub><code>⭐ if something here sparked an idea, leave a star on the way out ⭐</code></sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;section=footer&amp;color=0:060B16,55:0D2242,100:164E83" alt="" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=140&section=footer&text=stay%20in%20the%20void&fontSize=18&fontColor=3a3a3a&fontAlignY=70" width="100%"/>
