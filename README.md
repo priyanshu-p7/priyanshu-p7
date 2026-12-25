@@ -188,8 +188,8 @@ A serverless AI-powered application that evaluates resumes and provides actionab
 | Hack-a-Skill × Celesta '25, IIT Patna | **Qualified for Lucknow Multicity Round** |
 | CSE Academic Ranking — First Year | **Rank 2** |
 | CSE Academic Ranking — Second Year | **Rank 1** |
-| Academic Merit Scholarships | **₹88,000 Combined** |
-| Competitive Programming | **350+ Problems Solved** |
+| Academic Merit Scholarships | **₹99,000 Combined** |
+| Competitive Programming | **400+ Problems Solved** |
 | LeetCode | **Peak Rating: 1511** |
 
 ### Research Experience
@@ -206,16 +206,16 @@ Co-presented research at a national conference at **IIT Kanpur, May 2025**, expl
 
 <div align="center">
 
-<a href="https://leetcode.com/u/CodeSage_7/">
+<a href="https://leetcode.com/u/priyanshu-p7/">
   <img width="580" src="https://leetcard.jacoblin.cool/CodeSage_7?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Statistics" />
 </a>
 
 <br/><br/>
 
-<a href="https://leetcode.com/u/CodeSage_7/">
+<a href="https://leetcode.com/u/priyanshu-p7/">
   <img src="https://img.shields.io/badge/LeetCode-0B1526?style=for-the-badge&logo=leetcode&logoColor=38BDF8" alt="LeetCode Profile" />
 </a>
-<a href="https://codolio.com/profile/CodeSage_7">
+<a href="https://codolio.com/profile/priyanshu-p7">
   <img src="https://img.shields.io/badge/Coding%20Profile-0369A1?style=for-the-badge" alt="Codolio Profile" />
 </a>
 
