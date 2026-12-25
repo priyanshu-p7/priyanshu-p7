@@ -70,3 +70,11 @@ jobs:
             git commit -m "Update GitHub statistics"
             git push
           fi
+
+      - name: Generate Contribution Activity Graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: priyanshu-p7
+          options: "bg_color=0B1220&color=94A3B8&line=38BDF8&point=BAE6FD&area=true&area_color=164E83&hide_border=true&title_color=38BDF8&custom_title=Contribution%20Activity"
+          output_path: profile/activity-graph.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
