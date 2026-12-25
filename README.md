@@ -263,7 +263,11 @@ Co-presented research at a national conference at **IIT Kanpur, May 2025**, expl
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshu-p7&bg_color=0B1220&color=94A3B8&line=38BDF8&point=BAE6FD&area=true&area_color=164E83&hide_border=true&title_color=38BDF8&custom_title=Contribution%20Activity" alt="GitHub Contribution Graph" />
+<img
+  width="100%"
+  src="./profile/activity-graph.svg"
+  alt="GitHub Contribution Activity"
+/>
 
 </div>
 
